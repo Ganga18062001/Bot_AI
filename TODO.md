@@ -1,0 +1,4 @@
+- [x] Update App.jsx to use React Router v7 new API
+- [x] Update ChatPage.jsx to use useOutletContext
+- [x] Update HistoryPage.jsx to use useOutletContext
+- [x] Update FeedbackPage.jsx to use useOutletContext
