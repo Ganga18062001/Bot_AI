@@ -14,7 +14,8 @@ function handleSubmit(e) {
 e.preventDefault();
 
 
-const response = SAMPLE_QA[input.toLowerCase().trim()] || "Sorry, Did not understand your query!";
+const cleanedInput = input.toLowerCase().trim().replace(/[?]$/, '');
+const response = SAMPLE_QA[cleanedInput] || "Soul AI";
 
 
 setMessages(prev => [
@@ -35,7 +36,7 @@ setConversations(prev => [...prev, { messages, rating, comment }]);
 
 return (
 <div className="chat-page">
-<header><h1>Bot AI</h1></header>
+<header><span>Soul AI</span></header>
 
 
 {messages.map((m, i) => (
