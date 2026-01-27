@@ -15,7 +15,7 @@ e.preventDefault();
 
 
 const cleanedInput = input.toLowerCase().trim().replace(/[?]$/, '');
-const response = SAMPLE_QA[cleanedInput] || "Soul AI";
+const response = SAMPLE_QA[cleanedInput] || "I'm sorry, I don't have an answer for that question.";
 
 
 setMessages(prev => [

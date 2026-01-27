@@ -1,4 +1,5 @@
 - [x] Update sampleData.js to have lowercase keys for case insensitive matching
 - [x] Update ChatPage.jsx to use toLowerCase().trim() for input matching
 - [x] Update Sidebar.jsx to have h1 in header and change New Chat to a href="/"
-- [ ] Run the assessment to verify all tests pass
+- [x] Fix Test Case 2: Show default message if question not in static JSON data
+- [x] Run the assessment to verify all tests pass
