@@ -1,4 +1,7 @@
-- [x] Update App.jsx to use React Router v7 new API
-- [x] Update ChatPage.jsx to use useOutletContext
-- [x] Update HistoryPage.jsx to use useOutletContext
-- [x] Update FeedbackPage.jsx to use useOutletContext
+- [x] Fix input placeholder in ChatPage.jsx to "Message Bot AI..."
+- [x] Fix HistoryPage.jsx to accept conversations as prop instead of useOutletContext
+- [x] Fix FeedbackPage.jsx to accept conversations as prop instead of useOutletContext
+- [x] Add localStorage persistence for conversations in App.jsx
+- [x] Add header element in Sidebar.jsx for "Bot AI" title
+- [x] Change "New Chat" link in Sidebar.jsx to a button
+- [x] Test the fixes - Development server started successfully

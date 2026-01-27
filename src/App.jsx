@@ -1,5 +1,5 @@
 import { Routes, Route } from "react-router-dom";
-import { useState } from "react";
+import { useState, useEffect } from "react";
 
 import Sidebar from "./components/Sidebar";
 import ChatPage from "./Pages/ChatPage";
@@ -7,7 +7,14 @@ import HistoryPage from "./Pages/HistoryPage";
 import FeedbackPage from "./Pages/FeedbackPage";
 
 export default function App() {
-  const [conversations, setConversations] = useState([]);
+  const [conversations, setConversations] = useState(() => {
+    const saved = localStorage.getItem("conversations");
+    return saved ? JSON.parse(saved) : [];
+  });
+
+  useEffect(() => {
+    localStorage.setItem("conversations", JSON.stringify(conversations));
+  }, [conversations]);
 
   return (
     <div className="app-layout">

@@ -1,7 +1,4 @@
-import { useOutletContext } from "react-router-dom";
-
-export default function HistoryPage() {
-  const { conversations } = useOutletContext();
+export default function HistoryPage({ conversations }) {
 return (
 <div>
 <h2>Saved Conversations</h2>
