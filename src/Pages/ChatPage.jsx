@@ -14,7 +14,7 @@ function handleSubmit(e) {
 e.preventDefault();
 
 
-const response = SAMPLE_QA[input] || "Sorry, Did not understand your query!";
+const response = SAMPLE_QA[input.toLowerCase().trim()] || "Sorry, Did not understand your query!";
 
 
 setMessages(prev => [
@@ -35,8 +35,7 @@ setConversations(prev => [...prev, { messages, rating, comment }]);
 
 return (
 <div className="chat-page">
-<h1>How Can I Help You Today?</h1>
-<span>Soul AI</span>
+<header><h1>Bot AI</h1></header>
 
 
 {messages.map((m, i) => (

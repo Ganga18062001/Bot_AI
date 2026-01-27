@@ -6,9 +6,9 @@ export default function Sidebar({ conversations }) {
 
 return (
 <aside className="sidebar">
-<header>Bot AI</header>
+<header><h1>Bot AI</h1></header>
 <nav>
-<button onClick={() => navigate("/")}>New Chat</button>
+<a href="/">New Chat</a>
 <Link to="/history">Past Conversations</Link>
 <Link to="/feedback">All Feedback</Link>
 </nav>

@@ -1,7 +1,4 @@
-- [x] Fix input placeholder in ChatPage.jsx to "Message Bot AI..."
-- [x] Fix HistoryPage.jsx to accept conversations as prop instead of useOutletContext
-- [x] Fix FeedbackPage.jsx to accept conversations as prop instead of useOutletContext
-- [x] Add localStorage persistence for conversations in App.jsx
-- [x] Add header element in Sidebar.jsx for "Bot AI" title
-- [x] Change "New Chat" link in Sidebar.jsx to a button
-- [x] Test the fixes - Development server started successfully
+- [x] Update sampleData.js to have lowercase keys for case insensitive matching
+- [x] Update ChatPage.jsx to use toLowerCase().trim() for input matching
+- [x] Update Sidebar.jsx to have h1 in header and change New Chat to a href="/"
+- [ ] Run the assessment to verify all tests pass
