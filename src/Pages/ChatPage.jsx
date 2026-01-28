@@ -15,7 +15,7 @@ e.preventDefault();
 
 
 const cleanedInput = input.toLowerCase().trim().replace(/[?]$/, '');
-const response = SAMPLE_QA[cleanedInput] || "I'm sorry, I don't have an answer for that question.";
+const response = SAMPLE_QA[cleanedInput] || "Sorry, Did not understand your query!";
 
 
 setMessages(prev => [
@@ -36,7 +36,7 @@ setConversations(prev => [...prev, { messages, rating, comment }]);
 
 return (
 <div className="chat-page">
-<header><span>Soul AI</span></header>
+<header><h1>Bot AI</h1></header>
 
 
 {messages.map((m, i) => (

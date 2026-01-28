@@ -6,13 +6,13 @@ export default function Sidebar({ conversations }) {
 
 return (
 <aside className="sidebar">
-<header><h1>Bot AI</h1></header>
+<div><h2>Bot AI</h2></div>
 <nav>
 <a href="/">New Chat</a>
 <Link to="/history">Past Conversations</Link>
 <Link to="/feedback">All Feedback</Link>
 </nav>
-<p>Saved: {conversations.length}</p>
+<div>Saved: {conversations.length}</div>
 </aside>
 );
 }

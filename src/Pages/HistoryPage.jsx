@@ -1,6 +1,7 @@
 export default function HistoryPage({ conversations }) {
 return (
 <div>
+<header><span>Bot AI</span></header>
 <h2>Saved Conversations</h2>
 {conversations.map((c, i) => (
 <div key={i}>

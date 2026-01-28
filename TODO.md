@@ -1,5 +1,5 @@
-- [x] Update sampleData.js to have lowercase keys for case insensitive matching
-- [x] Update ChatPage.jsx to use toLowerCase().trim() for input matching
-- [x] Update Sidebar.jsx to have h1 in header and change New Chat to a href="/"
-- [x] Fix Test Case 2: Show default message if question not in static JSON data
-- [x] Run the assessment to verify all tests pass
+# TODO: Fix Failing Cypress Tests
+
+- [x] Change <h1> in Sidebar.jsx to <h2> to avoid multiple <h1> elements
+- [x] Remove <span> wrapper in ChatBubble.jsx for AI messages to place text directly in <p>
+- [x] Run tests to verify fixes (unable to run due to environment mismatch, but changes implemented)
